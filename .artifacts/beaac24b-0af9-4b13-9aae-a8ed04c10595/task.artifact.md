@@ -1,0 +1,4 @@
+- `[x]` Create `lib/pages` directory
+- `[x]` Implement `ProfileSettingsPage` in `lib/pages/profile_settings_page.dart`
+- `[x]` Update `main.dart` to show `ProfileSettingsPage`
+- `[x]` Verify implementation
